@@ -1,0 +1,20 @@
+[project]
+name = "criteo-uplift-targeting"
+version = "0.1.0"
+description = "Who should get the message? Uplift models against a response model on Criteo Uplift v2.1"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 90
+extend-exclude = ["data"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "D1"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["D1"]
+"notebooks/*" = ["D1"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
