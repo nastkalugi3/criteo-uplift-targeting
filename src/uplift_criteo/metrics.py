@@ -19,7 +19,7 @@ class Ranking:
     def __init__(self, y: np.ndarray, t: np.ndarray, score: np.ndarray):
         self.order = np.argsort(-np.asarray(score, dtype=np.float64), kind="stable")
         sorted_score = np.asarray(score)[self.order]
-        # Tied users cannot be separated, so the curve has a point only where score changes.
+        # Tied users cannot be separated, so points exist only where the score changes.
         self.ends = np.r_[np.flatnonzero(np.diff(sorted_score)), len(sorted_score) - 1]
         self.y = np.asarray(y, dtype=np.float64)[self.order]
         self.t = np.asarray(t, dtype=np.float64)[self.order]
@@ -40,7 +40,7 @@ class Ranking:
         return n_t + n_c, y_t - y_c * ratio
 
     def gain_per_user(self, budget: float, w: np.ndarray | None = None) -> float:
-        """Extra responders per user of the whole base when the top `budget` is targeted."""
+        """Extra responders per user of the base if the top `budget` is targeted."""
         n_t, n_c, y_t, y_c = self.cumulative(w)
         n = n_t + n_c
         i = int(np.searchsorted(n, budget * n[-1]))

@@ -50,7 +50,7 @@ def build_parquet() -> None:
             FROM bucketed
         ) TO '{cfg.PARQUET}' (FORMAT parquet)
     """)
-    n_rows = con.sql(f"SELECT count(*) FROM '{cfg.PARQUET}'").fetchone()[0]
+    n_rows = con.sql(f"SELECT count(*) FROM '{cfg.PARQUET}'").fetchall()[0][0]
     if n_rows != cfg.N_ROWS:
         raise ValueError(f"expected {cfg.N_ROWS} rows, got {n_rows}")
 

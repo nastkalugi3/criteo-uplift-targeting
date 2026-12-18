@@ -26,3 +26,8 @@ treatment flag; the chosen model must give Qini near 0 there.
 
 ## Changes after the first run
 
+None of the choices above was changed after the test set was opened.
+
+One observation for the next run, not acted on: the S-learner stopped at 598 of the
+600-tree cap, so it may be slightly under-fitted. Raising the cap now would mean tuning
+after seeing the test result.

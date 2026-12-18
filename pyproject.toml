@@ -10,6 +10,7 @@ extend-exclude = ["data"]
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B", "UP", "D1"]
+ignore = ["D107"]
 
 [tool.ruff.lint.per-file-ignores]
 "tests/*" = ["D1"]
