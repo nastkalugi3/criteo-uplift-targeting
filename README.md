@@ -1,5 +1,7 @@
 # Who should get the message? Uplift models vs a response model
 
+[![CI](https://github.com/nastkalugi3/criteo-uplift-targeting/actions/workflows/ci.yml/badge.svg)](https://github.com/nastkalugi3/criteo-uplift-targeting/actions/workflows/ci.yml)
+
 [Русская версия](README.ru.md) · Author: Anastasia Kalugina · Code: MIT
 
 A message (an ad, an e-mail, a call) costs money. A **response model** sends it to the people
