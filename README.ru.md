@@ -1,5 +1,7 @@
 # Кому отправить сообщение? Uplift-модели против модели отклика
 
+[![CI](https://github.com/nastkalugi3/criteo-uplift-targeting/actions/workflows/ci.yml/badge.svg)](https://github.com/nastkalugi3/criteo-uplift-targeting/actions/workflows/ci.yml)
+
 [English version](README.md) · Автор: Анастасия Калугина · Код: MIT
 
 Сообщение (реклама, письмо, звонок) стоит денег. **Модель отклика** отправляет его тем, кто
