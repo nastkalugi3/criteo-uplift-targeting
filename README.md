@@ -1,5 +1,7 @@
 # Who should get the message? Uplift models vs a response model
 
+![Who should get the message?](docs/cover.png)
+
 [![CI](https://github.com/nastkalugi3/criteo-uplift-targeting/actions/workflows/ci.yml/badge.svg)](https://github.com/nastkalugi3/criteo-uplift-targeting/actions/workflows/ci.yml)
 
 [Русская версия](README.ru.md) · Author: Anastasia Kalugina · Code: MIT
